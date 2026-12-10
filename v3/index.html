@@ -10,12 +10,12 @@
 <meta property="og:description" content="2027년 2월 21일 일요일 오후 3시 30분 · aT포레 웨딩홀 그랜드홀">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Ms+Madi&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css">
 <style>
 :root{--ink:#141414;--ink2:#555;--ink3:#9a9a9a;--line:#e6e6e6;--soft:#f4f4f4;
-  --sans:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif;
-  --it:'Instrument Serif',Times,serif;--sc:'Pinyon Script',cursive;--ease:cubic-bezier(.2,.7,.2,1)}
+  --sans:'SUIT',-apple-system,'Apple SD Gothic Neo',sans-serif;--pin:'Pinyon Script',cursive;
+  --it:'Times New Roman',Times,serif;--sc:'Ms Madi',cursive;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#ececec;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;word-break:keep-all;letter-spacing:-.01em}
@@ -25,7 +25,7 @@ a{color:inherit;text-decoration:none}
 section{padding:110px 26px;text-align:center;position:relative}
 .it{font-family:var(--it);font-style:italic}
 .h{font-family:var(--it);font-style:italic;font-size:30px;letter-spacing:.01em;text-transform:uppercase}
-.bw{filter:grayscale(1) contrast(1.05)}
+.bw{}
 .ph{color:var(--ink3);border-bottom:1px dashed #c8c8c8}
 
 /* reveal */
@@ -41,7 +41,7 @@ section{padding:110px 26px;text-align:center;position:relative}
 .corner{position:absolute;top:calc(14px + env(safe-area-inset-top));z-index:3;font-family:var(--it);font-style:italic;font-size:15px;opacity:0;animation:fade 1s ease 3.4s forwards}
 .corner.l{left:16px}.corner.r{right:16px}
 .ttl{position:absolute;left:0;right:0;top:36%;z-index:3;text-align:center}
-.ttl .sc{font-family:var(--sc);font-size:56px;line-height:1;white-space:nowrap}
+.ttl .sc{font-family:var(--sc);font-size:58px;letter-spacing:.05em;line-height:1;white-space:nowrap}
 .ttl .sc span{display:inline-block;opacity:0;transform:translateY(14px);filter:blur(8px);animation:letter .9s var(--ease) forwards}
 @keyframes letter{to{opacity:1;transform:none;filter:none}}
 .ttl .sub{font-family:var(--it);font-style:italic;font-size:17px;margin-top:10px;opacity:0;animation:fade 1.2s ease 2.6s forwards}
@@ -149,7 +149,7 @@ section{padding:110px 26px;text-align:center;position:relative}
 .share button{padding:15px 0;border:1px solid var(--ink);font-family:var(--it);font-style:italic;font-size:16px}
 .share button.dk{background:var(--ink);color:#fff}
 .foot{padding:90px 26px 60px;text-align:center}
-.foot .sc{font-family:var(--sc);font-size:38px}
+.foot .sc{font-family:var(--pin);font-size:38px}
 .foot p{font-family:var(--it);font-style:italic;font-size:14px;color:var(--ink3);margin-top:6px}
 .ct{margin-top:46px;display:flex;justify-content:center;gap:28px;font-size:13px}
 .ct div p{font-weight:700;margin-bottom:10px}
@@ -299,7 +299,7 @@ section{padding:110px 26px;text-align:center;position:relative}
   thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)goTo(+b.dataset.i)});
   setCur(0);
 
-  /* lightbox (shows the photo in colour) */
+  /* lightbox */
   const lb=$('#lb'),lbI=$('#lbI');let cur=0,sx=0;
   const show=i=>{cur=(i+order.length)%order.length;lbI.src=src(order[cur]);$('#lbC').textContent=pad(cur+1)+' / '+order.length};
   strip.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(i!==gi){goTo(i);return}show(i);lb.classList.add('on');document.documentElement.style.overflow='hidden'});
