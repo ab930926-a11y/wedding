@@ -91,20 +91,20 @@ section{padding:110px 26px;text-align:center;position:relative}
 .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 
 /* date */
-.date .mon{font-family:var(--it);font-style:italic;font-size:44px;margin-top:30px}
+.date .mon{font-size:40px;font-weight:300;margin-top:30px}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);row-gap:6px;max-width:300px;margin:28px auto 0}
-.cal span{height:38px;display:flex;align-items:center;justify-content:center;font-size:15px;position:relative}
-.cal .w{font-size:11px;color:var(--ink3);letter-spacing:.1em}
+.cal span{height:40px;display:flex;align-items:center;justify-content:center;font-size:17px;position:relative}
+.cal .w{font-size:13px;color:var(--ink2)}
 .cal .sun{color:#b85b5b}
 .cal svg{position:absolute;inset:0;margin:auto;width:36px;height:36px;overflow:visible}
 .cal circle{fill:none;stroke:var(--ink);stroke-width:1.1;stroke-dasharray:110;stroke-dashoffset:110;transition:stroke-dashoffset 1.4s var(--ease) .5s}
 .cal.on circle{stroke-dashoffset:0}
-.full{font-family:var(--it);font-style:italic;font-size:17px;color:var(--ink2);margin-top:26px}
+.full{font-size:16px;font-weight:600;color:var(--ink);margin-top:26px}
 .dd{font-size:15px;font-weight:700;margin-top:40px}
 .dd span{font-variant-numeric:tabular-nums}
 .cnt{display:flex;justify-content:center;gap:22px;margin-top:22px}
 .cnt b{display:block;font-size:26px;font-weight:300;font-variant-numeric:tabular-nums}
-.cnt small{font-family:var(--it);font-style:italic;font-size:13px;color:var(--ink3)}
+.cnt small{font-size:13px;color:var(--ink2)}
 
 /* info carousel */
 .info{padding:110px 0}
@@ -208,11 +208,11 @@ section{padding:110px 26px;text-align:center;position:relative}
 
 <section class="date">
   <p class="h fx">Date</p>
-  <p class="mon fx">February.</p>
+  <p class="mon fx">2월</p>
   <div class="cal fx" id="cal"></div>
-  <p class="full fx">Sunday, February 21, 2027 · 3:30 PM</p>
+  <p class="full fx">2027년 2월 21일 일요일 오후 3시 30분</p>
   <p class="dd fx">D<span id="dd"></span> <span style="font-weight:400">♡</span></p>
-  <div class="cnt fx"><div><b id="cD">0</b><small>days</small></div><div><b id="cH">0</b><small>hours</small></div><div><b id="cM">0</b><small>min</small></div><div><b id="cS">0</b><small>sec</small></div></div>
+  <div class="cnt fx"><div><b id="cD">0</b><small>일</small></div><div><b id="cH">0</b><small>시간</small></div><div><b id="cM">0</b><small>분</small></div><div><b id="cS">0</b><small>초</small></div></div>
 </section>
 
 <section class="info">
@@ -314,7 +314,7 @@ section{padding:110px 26px;text-align:center;position:relative}
   document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 
   /* calendar Feb 2027 */
-  let h='日月火水木金土'.split('').map((_,i)=>'<span class="w">'+['S','M','T','W','T','F','S'][i]+'</span>').join('');
+  let h='日月火水木金土'.split('').map((_,i)=>'<span class="w">'+['일','월','화','수','목','금','토'][i]+'</span>').join('');
   const f=new Date(2027,1,1).getDay();for(let i=0;i<f;i++)h+='<span></span>';
   for(let d=1;d<=28;d++){const w=(f+d-1)%7;h+='<span class="'+(w===0?'sun':'')+'">'+d+(d===21?'<svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" transform="rotate(-90 18 18)"/></svg>':'')+'</span>'}
   $('#cal').innerHTML=h;
