@@ -63,6 +63,9 @@ section{padding:110px 26px;text-align:center;position:relative}
 .duo .im{aspect-ratio:1;overflow:hidden}
 .duo img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.15);transition:transform 1.8s var(--ease)}
 .duo .on img{transform:scale(1)}
+.duo .im{position:relative}
+.duo .im img{filter:brightness(1.08) contrast(.94) saturate(.7)}
+.duo .im::after{content:"";position:absolute;inset:0;background:rgba(196,214,236,.22);mix-blend-mode:soft-light;pointer-events:none}
 .duo figcaption{margin-top:10px;font-size:15px;font-weight:700}
 .duo figcaption i{font-family:var(--it);font-weight:400;margin-right:4px}
 .duo:last-child figcaption{text-align:right}
