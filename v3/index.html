@@ -35,12 +35,12 @@ section{padding:110px 26px;text-align:center;position:relative}
 /* hero */
 .hero{height:100vh;height:100svh;min-height:620px;position:relative;padding:0}
 .hero-img{position:absolute;inset:0;overflow:hidden}
-.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.12);animation:zoom 4s var(--ease) forwards}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 72%;transform:scale(1.12);animation:zoom 4s var(--ease) forwards}
 @keyframes zoom{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(rgba(255,255,255,0),#fff 78%)}
 .corner{position:absolute;top:calc(14px + env(safe-area-inset-top));z-index:3;font-family:var(--it);font-style:italic;font-size:15px;opacity:0;animation:fade 1s ease 3.4s forwards}
 .corner.l{left:16px}.corner.r{right:16px}
-.ttl{position:absolute;left:0;right:0;top:36%;z-index:3;text-align:center}
+.ttl{position:absolute;left:0;right:0;top:calc(9% + env(safe-area-inset-top));z-index:3;text-align:center}
 .ttl .sc{font-family:var(--sc);font-size:clamp(40px,12.5vw,52px);letter-spacing:.03em;line-height:1;white-space:nowrap}
 .ttl .sc span{display:inline-block;opacity:0;transform:translateY(14px);filter:blur(8px);animation:letter .9s var(--ease) forwards}
 @keyframes letter{to{opacity:1;transform:none;filter:none}}
@@ -54,7 +54,7 @@ section{padding:110px 26px;text-align:center;position:relative}
 .stem{width:1px;height:70px;background:var(--ink);margin:0 auto 26px;transform-origin:top;transform:scaleY(0);transition:transform 1.4s var(--ease)}
 .on .stem,.stem.on{transform:scaleY(1)}
 .big{margin-top:60px;line-height:.92}
-.big .a{display:block;font-size:54px;font-weight:800;letter-spacing:-.03em}
+.big .a{display:block;font-size:46px;font-weight:200;letter-spacing:.04em;line-height:1.08}
 .big .b{display:block;font-family:var(--sc);font-size:64px;font-weight:400;margin-top:6px}
 .big .c{display:block;font-family:var(--it);font-style:italic;font-size:22px;margin-top:22px;letter-spacing:.04em}
 .greet{font-size:14.5px;line-height:2.05;color:var(--ink2);margin-top:60px}
@@ -170,7 +170,7 @@ section{padding:110px 26px;text-align:center;position:relative}
 <div class="wrap">
 
 <header class="hero">
-  <div class="hero-img"><img class="bw" src="../photos/12.jpg" alt="장효진, 박지우" fetchpriority="high"></div>
+  <div class="hero-img"><img class="bw" src="../photos/02.jpg" alt="장효진, 박지우" fetchpriority="high"></div>
   <span class="corner l">hyojin</span><span class="corner r">jiwoo</span>
   <div class="ttl">
     <p class="sc" id="sc">A New Chapter</p>
